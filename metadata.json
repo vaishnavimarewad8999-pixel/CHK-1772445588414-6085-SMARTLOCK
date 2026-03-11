@@ -1,0 +1,8 @@
+{
+  "name": "SMARTLOCK – Secure Your Digital Life",
+  "description": "Secure Your Digital Life with SMARTLOCK - AI-Powered Digital Safety & Citizen Protection App protecting users from scams, phishing, and misinformation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
